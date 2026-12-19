@@ -44,6 +44,7 @@ export default async function Image() {
           />
           <div
             style={{
+              display: 'flex',
               fontSize: '48px',
               fontWeight: 900,
               letterSpacing: '-0.03em',
